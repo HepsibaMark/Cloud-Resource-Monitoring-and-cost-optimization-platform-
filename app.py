@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
@@ -158,6 +160,15 @@ def main() -> None:
             mime="text/markdown",
             use_container_width=True,
         )
+        docx_path = Path(__file__).resolve().parent / "docs" / "CloudPulse_Project_Report.docx"
+        if docx_path.exists():
+            st.download_button(
+                "Download Full Project Report (.docx)",
+                data=docx_path.read_bytes(),
+                file_name="CloudPulse_Project_Report.docx",
+                mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                use_container_width=True,
+            )
 
     # ---------------- Header & KPIs ----------------
     st.title("Cloud Resource Monitoring & Cost Optimization Platform")
