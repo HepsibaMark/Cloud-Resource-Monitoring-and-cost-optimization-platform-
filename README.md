@@ -1,5 +1,7 @@
 # ☁️ CloudPulse — Cloud Resource Monitoring & Cost Optimization Platform
 
+[![CI](https://github.com/HepsibaMark/Cloud-Resource-Monitoring-and-cost-optimization-platform-/actions/workflows/ci.yml/badge.svg)](https://github.com/HepsibaMark/Cloud-Resource-Monitoring-and-cost-optimization-platform-/actions/workflows/ci.yml)
+
 CloudPulse is an interactive **Multi-Cloud FinOps & Resource Monitoring Platform** built with **Python, Streamlit, Plotly, SQLite, and `psutil`**. It combines realistic multi-cloud telemetry simulation (AWS, Azure, GCP) with live local-host monitoring, automated cost-optimization recommendations, statistical spend anomaly detection, 30-day spend forecasting, and an interactive What-If FinOps simulator.
 
 ---
