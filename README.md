@@ -94,3 +94,17 @@ The dashboard will open in your browser at `http://localhost:8501`.
 ```powershell
 pytest -v
 ```
+
+---
+
+## 👥 Team Members
+
+| Name | Roll Number |
+|---|---|
+| Hepsiba Selvi M | 2024510021 |
+| Sowmiya A | 2024510031 |
+| Niranjana R | 2024510047 |
+| Mahalakshmi S | 2024510012 |
+| Raychel jaisha D | 2024510056 |
+
+See [PROJECT_REPORT.md](./PROJECT_REPORT.md) for the full project report.
