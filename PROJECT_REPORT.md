@@ -16,8 +16,11 @@
 
 ## 2. Submitting Member Details
 
+- **Team:** Team 11
+- **Institution:** Madras Institute of Technology, Anna University
 - **Name:** Hepsiba Selvi M
 - **Roll Number:** 2024510021
+- **Downloadable Word Report:** [CloudPulse_Project_Report.docx](./docs/CloudPulse_Project_Report.docx)
 
 ---
 
@@ -98,7 +101,7 @@ Critical Cost Anomalies Detected:
 
 What-If Simulation (15% Growth, 75% Dev Off-Hours, 50% RI, 20% Spot):
   - Unoptimized Run-Rate: $7,846.60/mo
-  - Optimized Run-Rate:   $4,878.62/mo ($35,615.72 annualized savings)
+  - Optimized Run-Rate:   $4,611.40/mo ($3,235.20/mo | $38,822.44 annualized savings)
 ```
 
 ```text
@@ -108,23 +111,28 @@ tests/test_platform.py::test_recommendations_and_finops_score PASSED     [ 40%]
 tests/test_platform.py::test_anomaly_detection_and_forecasting PASSED    [ 60%]
 tests/test_platform.py::test_what_if_and_exporter_and_host_snapshot PASSED [ 80%]
 tests/test_platform.py::test_streamlit_app_renders PASSED                [100%]
-============================= 5 passed in 12.09s ==============================
+============================= 5 passed in 11.41s ==============================
 ```
 
 ### 7.2 Dashboard UI Screenshots (`http://localhost:8501`)
 
-> **Note for Final Submission (Word / PDF):** Capture each tab from `http://localhost:8501` using `Win + Shift + S` and insert the screenshots below:
+1. **Executive Overview — KPIs & Spend Breakdown**
+   ![Executive Overview KPIs](./docs/screenshots/01_executive_overview_kpis.png)
 
-1. **Executive Overview Tab** — KPI Cards, Budget Utilization Bar, Cloud Provider Donut Chart, Environment Spend Bar Chart, and 30-Day Spend Forecast.
-   - _[Insert Screenshot 1: Executive Overview]_
-2. **Resource Telemetry & Live Host Tab** — Multi-Cloud Fleet Table, CPU/Memory/Network/Disk Time-Series Charts, and `psutil` Live Host Monitor.
-   - _[Insert Screenshot 2: Resource Telemetry & Live Host]_
-3. **Cost Optimization Advisor Tab** — Savings by Category Chart and Interactive Apply Optimization Toggles.
-   - _[Insert Screenshot 3: Cost Optimization Advisor]_
-4. **Anomaly & Budget Alerts Tab** — Median/MAD Z-Score Cost Spike Timeline and Anomaly Table.
-   - _[Insert Screenshot 4: Anomaly & Budget Alerts]_
-5. **What-If FinOps Simulator Tab** — Interactive Growth, Off-Hours Scheduling, Savings Plans, and Spot Sliders.
-   - _[Insert Screenshot 5: What-If FinOps Simulator]_
+2. **Executive Overview — 30-Day Spend Forecast**
+   ![Executive Overview Forecast](./docs/screenshots/02_executive_overview_forecast.png)
+
+3. **Resource Telemetry & Live Host — Fleet Inventory**
+   ![Resource Telemetry Fleet Inventory](./docs/screenshots/03_resource_telemetry_inventory.png)
+
+4. **Cost Optimization Advisor**
+   ![Cost Optimization Advisor](./docs/screenshots/04_cost_optimization_advisor.png)
+
+5. **Anomaly & Budget Alerts**
+   ![Anomaly and Budget Alerts](./docs/screenshots/05_anomaly_budget_alerts.png)
+
+6. **What-If FinOps Simulator**
+   ![What-If FinOps Simulator](./docs/screenshots/06_what_if_simulator.png)
 
 ---
 
